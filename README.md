@@ -8,7 +8,8 @@ An AI-powered text summarization web application built using **Python**, **FastA
 
 This project is available as source code on GitHub. **There is no live running website link yet.** To use the app, follow the local installation steps below.
 
-**Repository:** https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace
+- **GitHub Repository:** [https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace](https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace)
+- **Hugging Face Model Files:** [Check & Download Model Files](https://huggingface.co/jasveer123/text-summarizer-t5/tree/main)
 
 ## 🚀 Features
 
@@ -46,7 +47,8 @@ Text-Summarizer-Using-HuggingFace/
 └── README.md
 ```
 
-> This structure reflects the files listed for the project. Make sure the uploaded repository contains the files and that template paths match the FastAPI code. Large model files may require Git LFS or a separate download method.
+> **Model Files:** Since the model files are large (around 244 MB), you can view and download all files (`config.json`, `generation_config.json`, `model.safetensors`, `tokenizer.json`, `tokenizer_config.json`) directly from Hugging Face here:  
+> 👉 **[https://huggingface.co/jasveer123/text-summarizer-t5/tree/main](https://huggingface.co/jasveer123/text-summarizer-t5/tree/main)**
 
 ## ⚙️ Installation and Local Setup
 
@@ -62,7 +64,11 @@ git clone https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace.git
 cd Text-Summarizer-Using-HuggingFace
 ```
 
-### 3. Install Required Libraries
+### 3. Download the Model Files
+
+Download all model files from the [Hugging Face Files & Versions page](https://huggingface.co/jasveer123/text-summarizer-t5/tree/main) and place them inside the `saved_summary_model/` folder.
+
+### 4. Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
@@ -74,15 +80,15 @@ If the requirements file is unavailable or incomplete, the core dependencies can
 pip install fastapi uvicorn transformers torch sentencepiece jinja2
 ```
 
-### 4. Run the Application
+### 5. Run the Application
 
 ```bash
 python -m uvicorn app:app --reload
 ```
 
-### 5. Open in Browser
+### 6. Open in Browser
 
-Visit **http://127.0.0.1:8000/** on the computer where the server is running.
+Visit **[http://127.0.0.1:8000/](http://127.0.0.1:8000/)** on the computer where the server is running.
 
 > `127.0.0.1` is a **local address**, not a public live-demo URL. The command assumes the FastAPI application object is called `app` in `app.py`.
 
@@ -133,11 +139,13 @@ Example response format:
 - Improved summarization accuracy
 - Cloud deployment and a public live-demo link
 
-## 👩‍💻 Developer
+## 👨‍💻 Developer
 
 **GitHub Username:** [jasveer2k5](https://github.com/jasveer2k5)
 
 **Project Repository:** [Text-Summarizer-Using-HuggingFace](https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace)
+
+**Hugging Face Model:** [jasveer123/text-summarizer-t5](https://huggingface.co/jasveer123/text-summarizer-t5/tree/main)
 
 ## 📄 License
 
