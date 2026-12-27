@@ -11,6 +11,8 @@ This project is available as source code on GitHub. **There is no live running w
 - **GitHub Repository:** [https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace](https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace)
 - **Hugging Face Model Files:** [Check & Download Model Files](https://huggingface.co/jasveer123/text-summarizer-t5/tree/main)
 
+##<img width="1767" height="887" alt="image" src="https://github.com/user-attachments/assets/47cc729b-99fc-4a29-99ba-d234ff5ac687" />
+
 ## 🚀 Features
 
 - AI-powered text summarization
