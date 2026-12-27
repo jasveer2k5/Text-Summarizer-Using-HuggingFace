@@ -26,7 +26,8 @@ An AI-powered Text Summarization web application built using Python, FastAPI, an
 
 ## 📂 Project Structure
 
-Text-Summarizer/
+```text
+Text-Summarizer-Using-HuggingFace/
 │
 ├── app.py
 ├── index.html
@@ -39,13 +40,14 @@ Text-Summarizer/
 │
 ├── requirements.txt
 └── README.md
+```
 
 ## ⚙️ Installation
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Text-Summarizer-Using-HuggingFace.git
+git clone https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -114,3 +116,17 @@ Response:
 - Support for multiple languages
 - File upload functionality
 - Summary download option
+- Improved summarization accuracy
+- Cloud deployment
+
+## 👩‍💻 Developer
+
+**GitHub Username:** jasveer2k5
+
+**GitHub Profile:** https://github.com/jasveer2k5
+
+**Project Repository:** https://github.com/jasveer2k5/Text-Summarizer-Using-HuggingFace
+
+## 📄 License
+
+No license has been specified for this project.
