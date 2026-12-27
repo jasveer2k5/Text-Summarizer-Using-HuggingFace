@@ -11,8 +11,14 @@ from fastapi.staticfiles import StaticFiles
 app = FastAPI(title="Text Summarizer App", description="Text Summarization using T5", version="1.0")
 
 # model & tokenizer
-model = T5ForConditionalGeneration.from_pretrained("jasveer123/text-summarizer-t5")
-tokenizer = T5Tokenizer.from_pretrained("jasveer123/text-summarizer-t5")
+model = T5ForConditionalGeneration.from_pretrained(
+    "jasveer123/text-summarizer-t5",
+    torch_dtype=torch.float16
+)
+
+tokenizer = T5Tokenizer.from_pretrained(
+    "jasveer123/text-summarizer-t5"
+)
 
 # device
 if torch.backends.mps.is_available():
